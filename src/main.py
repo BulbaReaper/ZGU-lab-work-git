@@ -7,7 +7,6 @@ def factorial(n):
         result *= i
     return result
 
-
-print("Hello, World!")
+print("!2 trap dlroW ,olleH")
 print("Факториал числа 5:", factorial(5))
 "Оно работает"
