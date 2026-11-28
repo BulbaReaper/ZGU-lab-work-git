@@ -10,3 +10,4 @@ def factorial(n):
 
 print("Hello, World!")
 print("Факториал числа 5:", factorial(5))
+"Оно работает"
