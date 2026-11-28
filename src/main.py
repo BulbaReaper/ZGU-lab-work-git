@@ -17,7 +17,7 @@ def terminal(n):
         result += i
     return result
 
-print("Hello, World part 2!")
+print("!2 trap dlroW ,olleH")
 print("Факториал числа 5:", factorial(5))
 print("Терминал числа 5:", terminal(5))
 "Оно работает"
