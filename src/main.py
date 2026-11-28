@@ -7,7 +7,17 @@ def factorial(n):
         result *= i
     return result
 
+def terminal(n):
+    #Как факториал, только тут вместо произведения сумма
+    if not isinstance(n, int) or n < 0:
+        raise ValueError("Введите неотрицательное целое число")
 
-print("Hello, World!")
+    result = 0
+    for i in range(1, n + 1):
+        result += i
+    return result
+
+print("Hello, World part 2!")
 print("Факториал числа 5:", factorial(5))
+print("Терминал числа 5:", terminal(5))
 "Оно работает"
